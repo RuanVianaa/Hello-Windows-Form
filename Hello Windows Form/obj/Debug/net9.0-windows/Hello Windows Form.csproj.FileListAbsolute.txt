@@ -1,0 +1,16 @@
+C:\Users\ruanp\OneDrive\Documents\Hello Windows Form\Hello Windows Form\bin\Debug\net9.0-windows\Hello Windows Form.exe
+C:\Users\ruanp\OneDrive\Documents\Hello Windows Form\Hello Windows Form\bin\Debug\net9.0-windows\Hello Windows Form.deps.json
+C:\Users\ruanp\OneDrive\Documents\Hello Windows Form\Hello Windows Form\bin\Debug\net9.0-windows\Hello Windows Form.runtimeconfig.json
+C:\Users\ruanp\OneDrive\Documents\Hello Windows Form\Hello Windows Form\bin\Debug\net9.0-windows\Hello Windows Form.dll
+C:\Users\ruanp\OneDrive\Documents\Hello Windows Form\Hello Windows Form\bin\Debug\net9.0-windows\Hello Windows Form.pdb
+C:\Users\ruanp\OneDrive\Documents\Hello Windows Form\Hello Windows Form\obj\Debug\net9.0-windows\Hello_Windows_Form.Form1.resources
+C:\Users\ruanp\OneDrive\Documents\Hello Windows Form\Hello Windows Form\obj\Debug\net9.0-windows\Hello Windows Form.csproj.GenerateResource.cache
+C:\Users\ruanp\OneDrive\Documents\Hello Windows Form\Hello Windows Form\obj\Debug\net9.0-windows\Hello Windows Form.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ruanp\OneDrive\Documents\Hello Windows Form\Hello Windows Form\obj\Debug\net9.0-windows\Hello Windows Form.AssemblyInfoInputs.cache
+C:\Users\ruanp\OneDrive\Documents\Hello Windows Form\Hello Windows Form\obj\Debug\net9.0-windows\Hello Windows Form.AssemblyInfo.cs
+C:\Users\ruanp\OneDrive\Documents\Hello Windows Form\Hello Windows Form\obj\Debug\net9.0-windows\Hello Windows Form.csproj.CoreCompileInputs.cache
+C:\Users\ruanp\OneDrive\Documents\Hello Windows Form\Hello Windows Form\obj\Debug\net9.0-windows\Hello Windows Form.dll
+C:\Users\ruanp\OneDrive\Documents\Hello Windows Form\Hello Windows Form\obj\Debug\net9.0-windows\refint\Hello Windows Form.dll
+C:\Users\ruanp\OneDrive\Documents\Hello Windows Form\Hello Windows Form\obj\Debug\net9.0-windows\Hello Windows Form.pdb
+C:\Users\ruanp\OneDrive\Documents\Hello Windows Form\Hello Windows Form\obj\Debug\net9.0-windows\Hello Windows Form.genruntimeconfig.cache
+C:\Users\ruanp\OneDrive\Documents\Hello Windows Form\Hello Windows Form\obj\Debug\net9.0-windows\ref\Hello Windows Form.dll

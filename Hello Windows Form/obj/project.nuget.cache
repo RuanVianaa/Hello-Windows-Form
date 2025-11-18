@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "pET5+4CDDIo=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ruanp\\OneDrive\\Documents\\Hello Windows Form\\Hello Windows Form\\Hello Windows Form.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ruanp\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\9.0.11\\microsoft.windowsdesktop.app.ref.9.0.11.nupkg.sha512",
+    "C:\\Users\\ruanp\\.nuget\\packages\\microsoft.netcore.app.ref\\9.0.11\\microsoft.netcore.app.ref.9.0.11.nupkg.sha512",
+    "C:\\Users\\ruanp\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\9.0.11\\microsoft.aspnetcore.app.ref.9.0.11.nupkg.sha512",
+    "C:\\Users\\ruanp\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\9.0.11\\microsoft.netcore.app.host.win-x64.9.0.11.nupkg.sha512"
+  ],
+  "logs": []
+}
